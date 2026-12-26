@@ -1,5 +1,9 @@
 """Запуск экспериментов ЛР3 и обновление experiment_results.json."""
 
+#Госсен Арсений - линейная регрессия на Student_Performance.csv.
+#Горнак Виктория - логистическая регрессия на german.csv и её метрики.
+#Латфуллин Вячеслав - сравнение моделей, запуск общего эксперимента, experiment_results.json и REPORT.md.
+
 from __future__ import annotations
 
 import json
